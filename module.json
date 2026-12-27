@@ -7,6 +7,6 @@
     "author": "ZC, PsykoDev",
     "description": "Multi-class-skill replacement",
     "version": "102.2",
-    "servers": ["https://raw.githubusercontent.com/PsykoDev/Replacer-Skill/master/"],
+    "servers": ["https://raw.githubusercontent.com/CatAnnaDev/Replacer-Skill/master/"],
     "disableAutoUpdate": false
 }
